@@ -1,0 +1,17 @@
+{
+  "method": "SMOTE_floor_plus_CTGAN",
+  "alpha_smote_floor": 0.5,
+  "smote_type_for_floor": "SMOTENC",
+  "minority_class": 1,
+  "majority_class": 0,
+  "original_distribution": {
+    "0": 139733,
+    "1": 22622
+  },
+  "smote_floor_target_minority_for_gan": 69867,
+  "ctgan_generated_minority": 117111,
+  "final_distribution": {
+    "0": 139733,
+    "1": 139733
+  }
+}

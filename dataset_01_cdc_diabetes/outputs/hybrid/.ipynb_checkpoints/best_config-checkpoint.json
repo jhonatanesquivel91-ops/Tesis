@@ -1,0 +1,10 @@
+{
+  "alpha_smote_floor": 0.5,
+  "best_auc_pr_val": 0.3886570584450962,
+  "best_ctgan_params": {
+    "epochs": 300,
+    "batch_size": 500,
+    "pac": 5
+  },
+  "note": "SMOTE used only to reach minority floor for GAN training; final training set uses REAL + CTGAN minority to reach 1:1."
+}

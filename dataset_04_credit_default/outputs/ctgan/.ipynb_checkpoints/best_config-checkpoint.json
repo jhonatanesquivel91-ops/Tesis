@@ -1,0 +1,1 @@
+{"best_auc_pr": 0.4632915618171203, "best_params": {"epochs": 500, "batch_size": 500, "pac": 10}}
